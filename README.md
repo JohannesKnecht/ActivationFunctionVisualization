@@ -51,4 +51,4 @@ Relu:
 
 
 Sigmoid:
-[![Video](https://github.com/JohannesKnecht/ActivationFunctionVisualization/blob/main/sigmoid_more_neurons.png](https://github.com/JohannesKnecht/ActivationFunctionVisualization/blob/main/sigmoid_more_neurons.mp4)
+[![Video](https://github.com/JohannesKnecht/ActivationFunctionVisualization/blob/main/sigmoid_more_neurons.png)](https://github.com/JohannesKnecht/ActivationFunctionVisualization/blob/main/sigmoid_more_neurons.mp4)
