@@ -4,7 +4,8 @@
 Showing the limits of linear Models, since they come down to linear transformations, they are not able to learn the XOR-Function. The following is a visualization.
 
 # Linear Model (with bias):
-<video src="./linear.mp4" width="320" height="240" controls></video>
+[![Video](https://github.com/JohannesKnecht/ActivationFunctionVisualization/blob/main/linear.mp4)](https://github.com/JohannesKnecht/ActivationFunctionVisualization/blob/main/linear.mp4)
+
 
     model = tf.keras.Sequential()
     model.add(layers.Dense(100, activation='linear'))
@@ -20,7 +21,7 @@ Showing the limits of linear Models, since they come down to linear transformati
 # Non-linear Model:
 
 # Relu :
-<video src="./relu.mp4" width="320" height="240" controls></video>
+[![Video](https://github.com/JohannesKnecht/ActivationFunctionVisualization/blob/main/relu.mp4)](https://github.com/JohannesKnecht/ActivationFunctionVisualization/blob/main/relu.mp4)
 
     model = tf.keras.Sequential()
     model.add(layers.Dense(2, activation='relu'))
@@ -32,7 +33,7 @@ Showing the limits of linear Models, since they come down to linear transformati
     metrics=['accuracy'])
 
 # Sigmoid:
-<video src="./sigmoid.mp4" width="320" height="240" controls></video>
+[![Video](https://github.com/JohannesKnecht/ActivationFunctionVisualization/blob/main/sigmoid.mp4)](https://github.com/JohannesKnecht/ActivationFunctionVisualization/blob/main/sigmoid.mp4)
 
     model = tf.keras.Sequential()
     model.add(layers.Dense(2, activation='sigmoid'))
@@ -46,7 +47,8 @@ Showing the limits of linear Models, since they come down to linear transformati
 # With more neurons:
 
 Relu:
-<video src="./relu_more_neurons.mp4" width="320" height="240" controls></video>
+[![Video](https://github.com/JohannesKnecht/ActivationFunctionVisualization/blob/main/relu_more_neurons.mp4)](https://github.com/JohannesKnecht/ActivationFunctionVisualization/blob/main/relu_more_neurons.mp4)
+
 
 Sigmoid:
-<video src="./sigmoid_more_neurons.mp4" width="320" height="240" controls></video>
+[![Video](https://github.com/JohannesKnecht/ActivationFunctionVisualization/blob/main/sigmoid_more_neurons.mp4)](https://github.com/JohannesKnecht/ActivationFunctionVisualization/blob/main/sigmoid_more_neurons.mp4)
