@@ -4,6 +4,8 @@
 Showing the limits of linear Models, since they come down to linear transformations, they are not able to learn the XOR-Function. The following is a visualization.
 Click the thumbnail and download the video to get a nice visualization of the learning process.
 
+#### Note: While pushed to GitHub in 2026, the videos were created in 2020 using tensorflow 2.1.0, therefore the code is quite outdated.
+
 # Linear Model (with bias):
 [![Video](https://github.com/JohannesKnecht/ActivationFunctionVisualization/blob/main/linear.png)](https://github.com/JohannesKnecht/ActivationFunctionVisualization/blob/main/linear.mp4)
 
