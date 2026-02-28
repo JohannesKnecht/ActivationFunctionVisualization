@@ -2,6 +2,7 @@
 
 
 Showing the limits of linear Models, since they come down to linear transformations, they are not able to learn the XOR-Function. The following is a visualization.
+Click the thumbnail and download the video to get a nice visualization of the learning process.
 
 # Linear Model (with bias):
 [![Video](https://github.com/JohannesKnecht/ActivationFunctionVisualization/blob/main/linear.png)](https://github.com/JohannesKnecht/ActivationFunctionVisualization/blob/main/linear.mp4)
